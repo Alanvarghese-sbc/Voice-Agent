@@ -24,3 +24,4 @@ pydub==0.25.1
 
 # Optional: numpy for audio or AI-related calculations
 numpy==1.26.0
+
